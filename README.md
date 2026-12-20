@@ -1,4 +1,4 @@
-# Wink Reyes Valley
+# Winking Kings Valley
 
 The existing family Minecraft website, hosted with GitHub Pages. This is a plain static site: no package install, framework, or build service is needed to serve it.
 
