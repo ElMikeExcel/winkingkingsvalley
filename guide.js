@@ -206,7 +206,7 @@
     var footer = document.createElement('footer');
     var fwrap = document.createElement('div');
     fwrap.className = 'wrap';
-    fwrap.textContent = 'Wink Reyes Valley. A family Minecraft server.';
+    fwrap.textContent = 'Winking Kings Valley. A family Minecraft server.';
     footer.appendChild(fwrap);
     document.body.appendChild(footer);
   }
