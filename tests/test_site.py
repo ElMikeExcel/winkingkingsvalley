@@ -1,4 +1,4 @@
-# Excel signature: MikeExcel / WinkReyesValley. Existing contributor and upstream credits preserved.
+# Excel signature: MikeExcel / WinkingKingsValley. Existing contributor and upstream credits preserved.
 """Dependency-free structural and content regression checks."""
 import importlib.util
 import json
@@ -173,7 +173,7 @@ class SiteChecks(unittest.TestCase):
         self.assertIn('EliteMobs keeps its separate settings',self.text)
     def test_installed_mobile_wealthboard_instructions(self):
         panel=self.text.split('id="panel-leaderboards"',1)[1].split('id="panel-no-phantoms"',1)[0]
-        for phrase in ['ExcelWealthBoard 1.4.0 is installed', 'Wink Reyes Valley',
+        for phrase in ['ExcelWealthBoard 1.4.0 is installed', 'Winking Kings Valley',
                        'each full name and balance readable', 'same for Java and Bedrock',
                        'no permanent sidebar', 'no shortened names', '/leaderboard', '/baltop', '/mctop',
                        'No balances yet - go earn!', 'Phone-screen confirmation passed October 13.',

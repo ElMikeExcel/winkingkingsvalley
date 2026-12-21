@@ -1,4 +1,4 @@
-# Excel signature: MikeExcel / WinkReyesValley. Existing contributor and upstream credits preserved.
+# Excel signature: MikeExcel / WinkingKingsValley. Existing contributor and upstream credits preserved.
 from pathlib import Path
 import json,unittest
 ROOT=Path(__file__).resolve().parents[1]
