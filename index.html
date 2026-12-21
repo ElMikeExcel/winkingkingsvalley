@@ -30,8 +30,8 @@
       <code id="addr">play.excelgg.com</code>
       <button class="btn small" id="copy" type="button">Copy address</button>
     </div>
-    <p class="note addr-alt" id="addr-alt">One address for everyone now: <b>play.excelgg.com</b>. Bedrock (phone, iPad, tablet, Windows) pairs it with port <b>443</b>; Java (PC or Mac) types just the name — if the game asks for a port, it's <b>1234</b>.</p>
-    <p class="note" id="ports"><b>Bedrock</b> (phone, iPad, tablet, Windows): <b>play.excelgg.com</b> port <b>443</b> — the standard way in, on our own domain. No trust pop-up and nothing to retry; it just joins. <b>Java</b> (PC or Mac): <b>play.excelgg.com</b> — type just the name; if it asks for a port, use <b>1234</b>. The relay entry (<b>featheredpineapple.wdn.gg</b> port <b>443</b>) still works as a backup. The direct address doesn't work for Bedrock anymore: current Minecraft versions retired the connection method it uses — it still reaches the server for Java. Consoles: use the BedrockConnect steps below.</p>
+    <p class="note addr-alt" id="addr-alt">One address for everyone now: <b>play.excelgg.com</b>. Bedrock (phone, iPad, tablet, Windows) pairs it with port <b>443</b>; Java (PC or Mac) types just the name — if the game asks for a port, it's <b>443</b>.</p>
+    <p class="note" id="ports"><b>Bedrock</b> (phone, iPad, tablet, Windows): <b>play.excelgg.com</b> port <b>443</b> — the standard way in, on our own domain. No trust pop-up and nothing to retry; it just joins. <b>Java</b> (PC or Mac): <b>play.excelgg.com</b> — type just the name; if it asks for a port, use <b>443</b>. The relay entry (<b>featheredpineapple.wdn.gg</b> port <b>443</b>) still works as a backup. The direct address doesn't work for Bedrock anymore: current Minecraft versions retired the connection method it uses — it still reaches the server for Java. Consoles: use the BedrockConnect steps below.</p>
     <p class="note" id="bedrock-port-cutoff"><b>Bedrock has a new address: play.excelgg.com, port 443.</b> Since December 19, 2026, Bedrock joins on our own domain. Before that, Bedrock joined through the relay entry (<b>featheredpineapple.wdn.gg</b> port <b>443</b>) ever since the server moved home on November 21, 2026 — the relay still works as a backup. The old direct Bedrock entry (<b>winkreyes.duckdns.org</b> port <b>20795</b>) no longer works on current Minecraft versions — Mojang retired the connection method it used, so a current phone, tablet or Windows client can't join through it at all. That address still reaches the server for Java, and Java can use play.excelgg.com too.</p>
     <p class="server-status" style="margin:1rem 0 0;">
       <span id="server-status-pill" role="status" style="display:none;align-items:center;gap:.5rem;background:rgba(0,0,0,.3);color:#fff;font-weight:700;font-size:.95rem;padding:.45rem .9rem;border-radius:999px;">
@@ -83,8 +83,8 @@
       </article>
       <article class="card">
         <h3>Java on PC or Mac</h3>
-        <ol><li>Multiplayer, then Add Server</li><li>Address: <b>play.excelgg.com</b></li><li>Port: <b>1234</b> (only if it asks — the name usually finds the port itself)</li></ol>
-        <p class="note">Java players: type just the name — it finds the server by itself, from any network. The older address, winkreyes.duckdns.org port 1234, reaches the same server and still works.</p>
+        <ol><li>Multiplayer, then Add Server</li><li>Address: <b>play.excelgg.com</b></li><li>Port: <b>443</b> (only if it asks — the name usually finds the port itself)</li></ol>
+        <p class="note">Java players: type just the name — it finds the server by itself, from any network. The older address, winkreyes.duckdns.org port 443, reaches the same server and still works.</p>
       </article>
       <article class="card">
         <h3>Xbox, PlayStation, Switch</h3>
@@ -110,7 +110,7 @@
         <li>Join. There's no trust pop-up on this address — it just connects.</li>
       </ol>
       <p class="note"><b>Does the direct entry still work?</b> Not for Bedrock. Current Minecraft versions retired the connection method the direct entry (<b>winkreyes.duckdns.org</b> port <b>20795</b>) uses, so Bedrock can't join through it anymore. Use <b>play.excelgg.com</b> port <b>443</b>. The relay entry (<b>featheredpineapple.wdn.gg</b> port <b>443</b>) also still works as a backup — on the relay, if it errors the first time, tap Join once more; that's normal on that connection.</p>
-      <p class="note">Java players: use <b>play.excelgg.com</b> (port <b>1234</b> if it asks). The older winkreyes.duckdns.org port 1234 reaches the same server.</p>
+      <p class="note">Java players: use <b>play.excelgg.com</b> (port <b>443</b> if it asks). The older winkreyes.duckdns.org port 443 reaches the same server.</p>
     </div>
     <p class="note" id="discord"><b>Hang out with us on Discord:</b> announcements, screenshots, questions and family chat live in our Discord server. <a href="https://discord.gg/yDkUyM7xHS" target="_blank" rel="noopener noreferrer">Join our Discord</a>.</p>
   </section>
@@ -3850,7 +3850,7 @@
   }
   var javaRow = makeRow();
   javaRow.appendChild(makeBox('Java Address', 'play.excelgg.com'));
-  javaRow.appendChild(makeBox('Java Port', '1234'));
+  javaRow.appendChild(makeBox('Java Port', '443'));
   box.insertBefore(javaRow, addr);
   var bedrockRow = makeRow();
   bedrockRow.appendChild(makeBox('Bedrock Address', 'play.excelgg.com'));
