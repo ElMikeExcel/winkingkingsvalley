@@ -429,5 +429,14 @@
       </footer>
 
     </main>
+    <style>
+      .site-switch{position:fixed; left:16px; bottom:16px; z-index:40; background:#176b3c; color:#fff;
+        text-decoration:none; font-weight:700; font-size:14px; padding:10px 16px; border-radius:999px;
+        box-shadow:0 4px 14px rgba(0,0,0,.35); min-height:48px; display:inline-flex; align-items:center; gap:6px}
+      @media (prefers-color-scheme: dark){.site-switch{background:#6fce95; color:#0e1510}}
+      @media(max-width:520px){.site-switch{font-size:13px; padding:8px 13px}}
+      @media print{.site-switch{display:none!important}}
+    </style>
+    <a class="site-switch" href="/boogaloo/" aria-label="Go to the Excel Boogaloo site">&#8646; Excel Boogaloo</a>
   </body>
 </html>
