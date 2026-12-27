@@ -34,7 +34,7 @@
   <noscript>
     <p><b>Our servers:</b></p>
     <ul>
-      <li><a href="/wrv/">Winking Kings Valley</a> (play.excelgg.com)</li>
+      <li><a href="/wrv/">Winking Kings Valley</a> (play.excelgg.com, port 443)</li>
       <li><a href="/boogaloo/">Excel Boogaloo</a> (boogaloo.excelgg.com)</li>
     </ul>
   </noscript>
@@ -54,6 +54,7 @@ var SERVERS = [
     badge: 'Family survival · Java + Bedrock',
     blurb: 'Survival with RPG skills, cash for everyday play, and big adventures to share. Play together on a phone, iPad, tablet, PC, Mac or console.',
     address: 'play.excelgg.com',
+    portNote: 'Port 443. Adding the server on Bedrock (phone, tablet or console)? Put 443 in the Port box. The standard Bedrock port, 19132, will not connect.',
     statusUrl: 'https://api.mcstatus.io/v2/status/java/java.excelgg.com:443',
     site: '/wrv/',
     button: 'Go to the Winking Kings Valley site'
@@ -114,6 +115,13 @@ var SERVERS = [
     copyBtn.addEventListener('click', function () { copyValue(s.address); });
     addr.appendChild(copyBtn);
     card.appendChild(addr);
+
+    if (s.portNote) {
+      var portNote = document.createElement('p');
+      portNote.className = 'note';
+      portNote.textContent = s.portNote;
+      card.appendChild(portNote);
+    }
 
     var pill = document.createElement('p');
     pill.className = 'status-pill';
