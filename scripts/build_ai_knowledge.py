@@ -1,4 +1,4 @@
-"""Regenerate ai-knowledge.json from index.html + questions.html.
+"""Regenerate ai-knowledge.json from wrv/index.html + wrv/questions.html.
 Reconstructed Oct 23, 2026 to reproduce the existing corpus format (id/title/text chunks)."""
 import re, sys, json
 from html.parser import HTMLParser
@@ -98,7 +98,7 @@ def build(index_src, q_src):
     return chunk(L+Q)
 if __name__=='__main__':
     root=sys.argv[1] if len(sys.argv)>1 else '.'
-    d=build(open(root+'/index.html').read(), open(root+'/questions.html').read())
+    d=build(open(root+'/wrv/index.html').read(), open(root+'/wrv/questions.html').read())
     out=sys.argv[2] if len(sys.argv)>2 else root+'/ai-knowledge.json'
     open(out,'w').write(json.dumps(d,ensure_ascii=False,indent=1))
     print(len(d),'chunks')

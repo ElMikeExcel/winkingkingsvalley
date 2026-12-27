@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel Boogaloo | A modded Minecraft server</title>
+<meta name="description" content="Excel Boogaloo is a modded Minecraft server for Java Edition on PC, running the Integrated Boogaloo modpack. One big pack, a few extra mods, and a small group of four players.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2379553a'/%3E%3Crect width='16' height='6' fill='%235d9b3a'/%3E%3Crect x='2' y='6' width='3' height='2' fill='%235d9b3a'/%3E%3Crect x='10' y='6' width='2' height='3' fill='%235d9b3a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/redesign.css">
+</head>
+<body>
+
+<p class="site-credit" style="text-align:center;font-size:.85rem;margin:.6rem 1rem 0;">Looking for our other servers? <a href="/"><b>Back to all our servers</b></a> at excelgg.com.</p>
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Excel Boogaloo</h1>
+    <p class="tagline">A modded Minecraft server</p>
+    <p class="sub">A big modpack adventure for a small group: dimensions to explore, bosses to beat and machines to build, all in one pack, plus a few extra mods we picked ourselves.</p>
+    <a class="btn big" href="join.html">How to join</a>
+    <a class="btn big" href="changelog.html">Change log</a>
+  </div>
+</header>
+<section class="server-strip">
+  <div class="wrap">
+    <div class="addr">
+      <code id="addr">boogaloo.excelgg.com</code>
+      <button class="btn small" id="copy" type="button">Copy address</button>
+    </div>
+    <p class="note addr-alt">Java Edition on a PC or Mac. Type just the name, no port needed.</p>
+    <p class="server-status" style="margin:1rem 0 0;">
+      <span id="server-status-pill" role="status" style="display:none;align-items:center;gap:.5rem;background:rgba(0,0,0,.3);color:#fff;font-weight:700;font-size:.95rem;padding:.45rem .9rem;border-radius:999px;">
+        <span id="server-status-dot" aria-hidden="true" style="width:.65rem;height:.65rem;border-radius:50%;background:#9aa38f;flex:none;"></span>
+        <span id="server-status-text"></span>
+      </span>
+    </p>
+    <p class="note" id="copied" aria-live="polite"></p>
+  </div>
+</section>
+
+<main class="wrap">
+  <nav class="toc" aria-label="On this page">
+    <span class="toc-label">On this page:</span>
+    <a href="#about">What is this server?</a>
+    <a href="#good-to-know">Good to know</a>
+    <a href="join.html">How to join</a>
+    <a href="changelog.html">Change log</a>
+  </nav>
+
+  <section>
+    <h2 id="about"><span class="h2em" aria-hidden="true">🎒</span> What is this server?</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>The pack</h3>
+        <p>Excel Boogaloo runs the <b>Integrated Boogaloo</b> modpack by CraisinLord, version <b>1.4.0</b>. Minecraft 1.21.1 on NeoForge, with 150 plus mods in the pack itself. Think Crazy Craft, rebuilt newer and fresher: new dimensions, quests, bosses, dungeons and tech, all woven into one adventure.</p>
+      </article>
+      <article class="card">
+        <h3>Our extra mods</h3>
+        <p>Nine extra jars on top of the pack, picked by the players: Easy Villagers, Enigmatic Legacy Plus, Cleave, Easy Anvils, Easy Magic, Easy Shulker Boxes and Disenchanting Forge, plus Patchouli and Caelus API, the two helpers Enigmatic Legacy Plus needs. Every player adds the same jars, and the <a href="join.html">Join page</a> lists each one with its download link.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="good-to-know"><span class="h2em" aria-hidden="true">📌</span> Good to know</h2>
+    <div class="howto">
+      <ul>
+        <li><b>Java Edition only.</b> This server does not work on phones, tablets, consoles or Bedrock. You need Minecraft Java Edition on a PC or Mac.</li>
+        <li><b>Everyone matches the server.</b> Pack version <b>1.4.0</b> exactly, plus the same 9 extra jars. A different version or a missing jar and the server will not let you in. The <a href="join.html">Join page</a> walks through it step by step.</li>
+        <li><b>Open join.</b> There is no whitelist. Anyone with the address can join, so share it only with people you trust.</li>
+        <li><b>Give the game enough RAM.</b> Set about 6 GB in the CurseForge app or the pack will stutter and crash. Step 4 on the <a href="join.html">Join page</a> shows where.</li>
+      </ul>
+    </div>
+    <p class="note" id="discord"><b>Questions or stuck?</b> Ask in our Discord server and we will get you sorted. The help channel there is shared by both servers, so say you mean <b>Excel Boogaloo</b> when you ask, and nobody wastes time on the wrong server. <a href="https://discord.gg/yDkUyM7xHS" target="_blank" rel="noopener noreferrer">Join our Discord</a>.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">Excel Boogaloo. A modded Minecraft server. · <a href="/">All our servers</a> · <a href="https://discord.gg/yDkUyM7xHS" target="_blank" rel="noopener noreferrer">Join our Discord</a></div></footer>
+
+<script>
+(function(){
+  var pill = document.getElementById('server-status-pill');
+  var dot = document.getElementById('server-status-dot');
+  var label = document.getElementById('server-status-text');
+  if (!pill || !dot || !label) return;
+  var STATUS_URL = 'https://api.mcstatus.io/v2/status/java/boogaloo.excelgg.com';
+  function show(color, text){
+    dot.style.background = color;
+    label.textContent = text;
+    pill.style.display = 'inline-flex';
+  }
+  function check(){
+    var settled = false;
+    var timer = setTimeout(function(){
+      if (!settled) { settled = true; show('#9aa38f', 'Server status unknown'); }
+    }, 10000);
+    fetch(STATUS_URL, { cache: 'no-store' })
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        if (d && d.online === true && d.players) {
+          show('#57c84c', 'Server online · ' + (d.players.online || 0) + ' of ' + (d.players.max || 10) + ' playing');
+        } else if (d && d.online === false) {
+          show('#e05252', 'Server offline');
+        } else {
+          show('#9aa38f', 'Server status unknown');
+        }
+      })
+      .catch(function(){
+        if (!settled) { settled = true; clearTimeout(timer); show('#9aa38f', 'Server status unknown'); }
+      });
+  }
+  check();
+  setInterval(check, 60000);
+})();
+</script>
+<script>
+(function(){
+  var btn = document.getElementById('copy');
+  var addr = document.getElementById('addr');
+  var status = document.getElementById('copied');
+  if (!btn || !addr) return;
+  btn.addEventListener('click', function(){
+    var value = addr.textContent.trim();
+    function fallback(){
+      var range = document.createRange();
+      range.selectNodeContents(addr);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      if (status) status.textContent = 'Select it and copy it, or press and hold on a phone.';
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(value).then(function(){
+        if (status) status.textContent = 'Address copied!';
+      }, fallback);
+    } else fallback();
+  });
+})();
+</script>
+</body>
+</html>
