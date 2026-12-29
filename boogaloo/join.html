@@ -27,6 +27,11 @@
       <button class="btn small" id="copy" type="button">Copy address</button>
     </div>
     <p class="note addr-alt">Server address: <b>boogaloo.excelgg.com</b>. Just type that, no port needed. Jesús, when you are at Mike's house you can also use <b>10.0.0.84:444</b>.</p>
+    <p class="note addr-alt">If that doesn't work, use this:</p>
+    <div class="addr">
+      <code id="addr-alt">excelboogaloo.duckdns.org:444</code>
+      <button class="btn small" id="copy-alt" type="button">Copy address</button>
+    </div>
     <p class="note" id="copied" aria-live="polite"></p>
   </div>
 </section>
@@ -170,6 +175,30 @@
 (function(){
   var btn = document.getElementById('copy');
   var addr = document.getElementById('addr');
+  var status = document.getElementById('copied');
+  if (!btn || !addr) return;
+  btn.addEventListener('click', function(){
+    var value = addr.textContent.trim();
+    function fallback(){
+      var range = document.createRange();
+      range.selectNodeContents(addr);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      if (status) status.textContent = 'Select it and copy it, or press and hold on a phone.';
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(value).then(function(){
+        if (status) status.textContent = 'Address copied!';
+      }, fallback);
+    } else fallback();
+  });
+})();
+</script>
+<script>
+(function(){
+  var btn = document.getElementById('copy-alt');
+  var addr = document.getElementById('addr-alt');
   var status = document.getElementById('copied');
   if (!btn || !addr) return;
   btn.addEventListener('click', function(){
