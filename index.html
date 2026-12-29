@@ -35,6 +35,7 @@
     <p><b>Our servers:</b></p>
     <ul>
       <li><a href="/wrv/">Winking Kings Valley</a> (play.excelgg.com, port 443)</li>
+      <li>Winking Kings Valley backup: Java excelwkv.duckdns.org:443 · Bedrock featheredpineapple.wdn.gg:443</li>
       <li><a href="/boogaloo/">Excel Boogaloo</a> (boogaloo.excelgg.com)</li>
     </ul>
   </noscript>
@@ -57,7 +58,11 @@ var SERVERS = [
     portNote: 'Port 443. Adding the server on Bedrock (phone, tablet or console)? Put 443 in the Port box. The standard Bedrock port, 19132, will not connect.',
     statusUrl: 'https://api.mcstatus.io/v2/status/java/java.excelgg.com:443',
     site: '/wrv/',
-    button: 'Go to the Winking Kings Valley site'
+    button: 'Go to the Winking Kings Valley site',
+    spares: [
+      { label: 'Java', address: 'excelwkv.duckdns.org:443' },
+      { label: 'Bedrock', address: 'featheredpineapple.wdn.gg:443' }
+    ]
   },
   {
     name: 'Excel Boogaloo',
@@ -121,6 +126,31 @@ var SERVERS = [
       portNote.className = 'note';
       portNote.textContent = s.portNote;
       card.appendChild(portNote);
+    }
+
+    if (s.spares) {
+      var spareNote = document.createElement('p');
+      spareNote.className = 'note';
+      spareNote.textContent = "If that doesn't work, use this:";
+      card.appendChild(spareNote);
+      s.spares.forEach(function (sp) {
+        var spareLabel = document.createElement('p');
+        spareLabel.className = 'note';
+        spareLabel.textContent = sp.label + ':';
+        card.appendChild(spareLabel);
+        var spareAddr = document.createElement('div');
+        spareAddr.className = 'addr';
+        var spareCode = document.createElement('code');
+        spareCode.textContent = sp.address;
+        spareAddr.appendChild(spareCode);
+        var spareBtn = document.createElement('button');
+        spareBtn.className = 'btn small';
+        spareBtn.type = 'button';
+        spareBtn.textContent = 'Copy address';
+        spareBtn.addEventListener('click', function () { copyValue(sp.address); });
+        spareAddr.appendChild(spareBtn);
+        card.appendChild(spareAddr);
+      });
     }
 
     var pill = document.createElement('p');
