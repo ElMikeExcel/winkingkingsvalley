@@ -34,6 +34,16 @@
       <button class="btn small" id="copy" type="button">Copy address</button>
     </div>
     <p class="note addr-alt" id="addr-alt">One address for everyone now: <b>play.excelgg.com</b>. Bedrock (phone, iPad, tablet, Windows) pairs it with port <b>443</b>; Java (PC or Mac) types just the name — if the game asks for a port, it's <b>443</b>.</p>
+    <p class="note addr-alt">If that doesn't work, use this: <b>Java</b> (PC or Mac):</p>
+    <div class="addr">
+      <code id="addr-spare-java">excelwkv.duckdns.org:443</code>
+      <button class="btn small" id="copy-spare-java" type="button">Copy address</button>
+    </div>
+    <p class="note addr-alt"><b>Bedrock</b> (phone, iPad, tablet, Windows):</p>
+    <div class="addr">
+      <code id="addr-spare-bedrock">featheredpineapple.wdn.gg:443</code>
+      <button class="btn small" id="copy-spare-bedrock" type="button">Copy address</button>
+    </div>
     <p class="note" id="ports"><b>Bedrock</b> (phone, iPad, tablet, Windows): <b>play.excelgg.com</b> port <b>443</b> — the standard way in, on our own domain. No trust pop-up and nothing to retry; it just joins. <b>Java</b> (PC or Mac): <b>play.excelgg.com</b> — type just the name; if it asks for a port, use <b>443</b>. The relay entry (<b>featheredpineapple.wdn.gg</b> port <b>443</b>) still works as a backup. The direct address doesn't work for Bedrock anymore: current Minecraft versions retired the connection method it uses — it still reaches the server for Java. Consoles: use the BedrockConnect steps below.</p>
     <p class="note" id="bedrock-port-cutoff"><b>Bedrock has a new address: play.excelgg.com, port 443.</b> Since December 19, 2026, Bedrock joins on our own domain. Before that, Bedrock joined through the relay entry (<b>featheredpineapple.wdn.gg</b> port <b>443</b>) ever since the server moved home on November 21, 2026 — the relay still works as a backup. The old direct Bedrock entry (<b>winkreyes.duckdns.org</b> port <b>20795</b>) no longer works on current Minecraft versions — Mojang retired the connection method it used, so a current phone, tablet or Windows client can't join through it at all. That address still reaches the server for Java, and Java can use play.excelgg.com too.</p>
     <p class="server-status" style="margin:1rem 0 0;">
@@ -3893,6 +3903,35 @@
   bedrockRow.appendChild(makeBox('Bedrock Port', '443'));
   box.insertBefore(bedrockRow, addr);
   addr.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;';
+})();
+</script>
+
+<script>
+(function(){
+  var status = document.getElementById('copied');
+  function wire(btnId, addrId){
+    var btn = document.getElementById(btnId);
+    var addr = document.getElementById(addrId);
+    if (!btn || !addr) return;
+    btn.addEventListener('click', function(){
+      var value = addr.textContent.trim();
+      function fallback(){
+        var range = document.createRange();
+        range.selectNodeContents(addr);
+        var selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        if (status) status.textContent = 'Select it and copy it, or press and hold on a phone.';
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(value).then(function(){
+          if (status) status.textContent = 'Address copied!';
+        }, fallback);
+      } else fallback();
+    });
+  }
+  wire('copy-spare-java', 'addr-spare-java');
+  wire('copy-spare-bedrock', 'addr-spare-bedrock');
 })();
 </script>
 
