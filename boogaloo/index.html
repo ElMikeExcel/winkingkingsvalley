@@ -27,6 +27,11 @@
       <button class="btn small" id="copy" type="button">Copy address</button>
     </div>
     <p class="note addr-alt">Java Edition on a PC or Mac. Type just the name, no port needed.</p>
+    <p class="note addr-alt">If that doesn't work, use this:</p>
+    <div class="addr">
+      <code id="addr-alt">excelboogaloo.duckdns.org:444</code>
+      <button class="btn small" id="copy-alt" type="button">Copy address</button>
+    </div>
     <p class="server-status" style="margin:1rem 0 0;">
       <span id="server-status-pill" role="status" style="display:none;align-items:center;gap:.5rem;background:rgba(0,0,0,.3);color:#fff;font-weight:700;font-size:.95rem;padding:.45rem .9rem;border-radius:999px;">
         <span id="server-status-dot" aria-hidden="true" style="width:.65rem;height:.65rem;border-radius:50%;background:#9aa38f;flex:none;"></span>
@@ -119,6 +124,30 @@
 (function(){
   var btn = document.getElementById('copy');
   var addr = document.getElementById('addr');
+  var status = document.getElementById('copied');
+  if (!btn || !addr) return;
+  btn.addEventListener('click', function(){
+    var value = addr.textContent.trim();
+    function fallback(){
+      var range = document.createRange();
+      range.selectNodeContents(addr);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      if (status) status.textContent = 'Select it and copy it, or press and hold on a phone.';
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(value).then(function(){
+        if (status) status.textContent = 'Address copied!';
+      }, fallback);
+    } else fallback();
+  });
+})();
+</script>
+<script>
+(function(){
+  var btn = document.getElementById('copy-alt');
+  var addr = document.getElementById('addr-alt');
   var status = document.getElementById('copied');
   if (!btn || !addr) return;
   btn.addEventListener('click', function(){
