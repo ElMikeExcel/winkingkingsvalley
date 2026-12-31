@@ -21,7 +21,7 @@ class Page(HTMLParser):
 class SiteChecks(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.text = (ROOT/'wrv'/'index.html').read_text()
+        cls.text = (ROOT/'wkv'/'index.html').read_text()
         cls.page = Page(cls.text)
         cls.data = json.loads((ROOT/'data/mcmmo-guide.json').read_text())
         cls.ids = [a['id'] for _,a in cls.page.nodes if 'id' in a]
