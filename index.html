@@ -34,7 +34,7 @@
   <noscript>
     <p><b>Our servers:</b></p>
     <ul>
-      <li><a href="/wrv/">Winking Kings Valley</a> (play.excelgg.com, port 443)</li>
+      <li><a href="/wkv/">Winking Kings Valley</a> (play.excelgg.com, port 443)</li>
       <li>Winking Kings Valley backup: Java excelwkv.duckdns.org:443 · Bedrock featheredpineapple.wdn.gg:443</li>
       <li><a href="/boogaloo/">Excel Boogaloo</a> (boogaloo.excelgg.com)</li>
     </ul>
@@ -57,7 +57,7 @@ var SERVERS = [
     address: 'play.excelgg.com',
     portNote: 'Port 443. Adding the server on Bedrock (phone, tablet or console)? Put 443 in the Port box. The standard Bedrock port, 19132, will not connect.',
     statusUrl: 'https://api.mcstatus.io/v2/status/java/java.excelgg.com:443',
-    site: '/wrv/',
+    site: '/wkv/',
     button: 'Go to the Winking Kings Valley site',
     spares: [
       { label: 'Java', address: 'excelwkv.duckdns.org:443' },
@@ -206,7 +206,7 @@ var SERVERS = [
 </script>
 <script>
 /* Old links to the Winking Kings Valley homepage carried section anchors
-   (for example excelgg.com/#join). The homepage now lives at /wrv/, so send
+   (for example excelgg.com/#join). The homepage now lives at /wkv/, so send
    those anchors on to the same section there. */
 (function () {
   var known = ['top', 'join', 'seals', 'after-fifth-seal', 'after-fifth-seal-more',
@@ -216,7 +216,7 @@ var SERVERS = [
   var hash = (location.hash || '').replace(/^#/, '');
   if (!hash) return;
   if (known.indexOf(hash) !== -1 || hash.indexOf('cl-') === 0 || hash.indexOf('month-') === 0) {
-    location.replace('/wrv/#' + hash);
+    location.replace('/wkv/#' + hash);
   }
 })();
 </script>
