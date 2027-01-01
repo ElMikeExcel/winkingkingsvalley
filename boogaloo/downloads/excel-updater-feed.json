@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:47:15Z",
+  "generatedAt": "2027-01-01T16:35:55Z",
   "pack": {
     "id": "excel-boogaloo",
     "name": "Excel Boogaloo",
@@ -1609,9 +1609,34 @@
     "size": 1089057875
   },
   "updater": {
-    "latestVersion": "1.0.0",
-    "exeUrl": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v1/ExcelUpdater.exe",
-    "exeSha256": "3634ea4c02250928e93a61ca627fcdd17289e628d362b8d1aa8153ccdbb85414",
-    "notes": "First release of Excel Updater."
-  }
+    "latestVersion": "2.0.0",
+    "release": "v2",
+    "exeUrl": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v2/ExcelUpdater.exe",
+    "exeSha256": "54996a47bfe4976777c1c07cd7d244015f0fa85257874790c40b6e763b0c418d",
+    "notes": "Sets up the whole game for new players, and keeps the server's settings files right."
+  },
+  "setupBundle": {
+    "zipName": "Excel.Boogaloo.Setup.V4.zip",
+    "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v2/Excel.Boogaloo.Setup.V4.zip",
+    "sha256": "5be29083b56288220b75335c02e2b33cb1a31778b78083d315439b21d8c66b40",
+    "size": 39866656,
+    "unpackedSize": 74079541,
+    "files": 10629,
+    "gameVersion": "1.21.1",
+    "loader": "neoforge-21.1.268"
+  },
+  "configFiles": [
+    {
+      "path": "config/Weather2/Particle.toml",
+      "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v2/config.Weather2.Particle.toml",
+      "sha256": "a94c469cabab01d5985eef6681ecabd9cf2f3b60ee83d4597beaeda9c50297d0",
+      "size": 822
+    },
+    {
+      "path": "kubejs/config/web_server.json",
+      "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v2/config.kubejs.web_server.json",
+      "sha256": "04f97399e5ebbafddc78b786d8476d5fd6aad44753e01f1becee23b5dc7bd577",
+      "size": 126
+    }
+  ]
 }
