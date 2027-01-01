@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:13:44Z",
+  "generatedAt": "2027-01-01T15:42:27Z",
   "pack": {
     "id": "excel-boogaloo",
     "name": "Excel Boogaloo",
@@ -542,6 +542,13 @@
       "size": 91425,
       "source": "asset",
       "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/boogaloo-mods-v4/ExcelInterface-NeoForge-v1.jar"
+    },
+    {
+      "name": "ExcelMapKeeper-v3.jar",
+      "sha256": "d97d0ec07c0528ee08f4741a5fb40d3d2ca14247d4abdf776ce804507b720619",
+      "size": 59183,
+      "source": "asset",
+      "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/boogaloo-mods-v4/ExcelMapKeeper-v3.jar"
     },
     {
       "name": "ExcelProtect-NeoForge-v2.jar",
