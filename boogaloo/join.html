@@ -54,9 +54,27 @@
     <p class="note">This is a Java Edition server on PC. It does not work on phones, consoles, or Bedrock.</p>
   </section>
 
+  <section id="updater">
+    <h2><span class="h2em" aria-hidden="true">👑</span> Already installed? Update in one tap</h2>
+    <p><b>Excel Updater</b> is a small Windows program that updates your Excel Boogaloo mods for you. It finds your game, downloads what you are missing, checks every file, and saves a copy of your old mods first.</p>
+    <div class="howto">
+      <p><a class="btn" href="https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v1/ExcelUpdater.exe"><b>Download Excel Updater (Windows, about 46 MB)</b></a></p>
+      <ol>
+        <li>Close Minecraft, then open <code>ExcelUpdater.exe</code>.</li>
+        <li>It shows the game it found. Tap <b>Update</b>, check how big the download is, then tap <b>Update now</b>.</li>
+        <li>When it says <b>Done</b>, join <b>boogaloo.excelgg.com</b> like always.</li>
+      </ol>
+      <p>Windows may say <b>"Windows protected your PC"</b> the first time. That's normal for a new program. Tap <b>More info</b>, then <b>Run anyway</b>, and the updater opens right after.</p>
+    </div>
+    <p class="note"><b>Your map, your worlds and your settings are not touched.</b> Only the mods folder changes. If an update does not work out, it puts your old mods back automatically. If you want to go back, open the updater and tap <b>Undo this update</b>.</p>
+    <p class="note">Mods you added yourself stay right where they are. The updater only touches the server's mods, and it lists yours on the screen as left alone. On a Mac, use the zip below.</p>
+    <p class="note">SHA-256 of the file, if you like to check: <code style="overflow-wrap:anywhere">3634ea4c02250928e93a61ca627fcdd17289e628d362b8d1aa8153ccdbb85414</code></p>
+  </section>
+
   <section>
     <h2><span class="h2em" aria-hidden="true">📦</span> The full mod pack: Excel Boogaloo Mods V4</h2>
     <p>Already have the pack installed and just want your mods folder to match the server in one move? This is the whole current mod set in one zip: <b>225 mods</b>, the same jars the server runs, including all 16 extra mods, the mods from the Dec 29 player vote (MineColonies, FTB Essentials, Paxel Lite), the Excel Details Mod v6 (our damage and healing meter, now with a grid layout and Shielding counts), the new Excel Interface Mod v1 (move and recolor your own screen), ExcelProtect v4, and our Poisonous Potato hotbar crash fix. It needs <b>NeoForge 21.1.268</b>. It is a big download, about 1.1 GB.</p>
+    <p class="note"><b>On Windows, <a href="#updater">Excel Updater</a> does this whole section for you.</b> The steps below are the way to do it by hand.</p>
     <div class="howto">
       <p><a class="btn" href="https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/boogaloo-mods-v4/Excel.Boogaloo.Mods.V4.zip"><b>Download Excel Boogaloo Mods V4 (one zip, about 1.1 GB)</b></a></p>
       <ol>
@@ -256,6 +274,7 @@
     <h2><span class="h2em" aria-hidden="true">🛠️</span> If something goes wrong</h2>
     <div class="howto">
       <ul>
+        <li><b>Excel Updater stopped or says something went wrong:</b> the screen tells you whether anything changed and what to do. Tap <b>Try again</b>. Still stuck? Tap <b>Open the folder</b> and send us <code>updater.log</code> in Discord.</li>
         <li><b>The import did not work, or the app cannot read the profile zip:</b> download it again, a half-finished download will not import. If it still fails, use the manual way on this page. It builds the same setup.</li>
         <li><b>"Mod mismatch", or the server rejects you when joining:</b> you missed one of the 16 jars in Step 3, or your pack version is not exactly 1.4.0. Check both.</li>
         <li><b>"Unknown keys" error when joining, or the game stops at "Mod easypaxellite requires neoforge 21.1.268":</b> your NeoForge is still 21.1.267. The server moved to 21.1.268 with the Dec 29 vote mods. The profile import at the top of this page does the bump for you; if you run the pack another way, update the loader to 21.1.268.</li>
