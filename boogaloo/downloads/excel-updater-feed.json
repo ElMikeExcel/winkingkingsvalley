@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:18:04Z",
+  "generatedAt": "2027-01-01T09:13:44Z",
   "pack": {
     "id": "excel-boogaloo",
     "name": "Excel Boogaloo",
@@ -1594,6 +1594,13 @@
       "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/boogaloo-mods-v4/Excel.Boogaloo.Mods.V4-changed-jars.zip",
       "sha256": "6a32b97bf0d2e91bb11d1f506fcd5b50b2b191e64daa6959403e2e58ca2a190c",
       "size": 198372350
+    },
+    {
+      "fromVersion": "V4",
+      "zipName": "Excel.Boogaloo.Mods.V4-profile-top-up.zip",
+      "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/boogaloo-mods-v4/Excel.Boogaloo.Mods.V4-profile-top-up.zip",
+      "sha256": "6fa4489d3bdf3efff4b2cf3ace77e256a56f4fa823ddd0c22381f9e1f5655f9b",
+      "size": 6767646
     }
   ],
   "fullPackZip": {
@@ -1602,9 +1609,9 @@
     "size": 1089057875
   },
   "updater": {
-    "latestVersion": null,
-    "exeUrl": null,
-    "exeSha256": null,
-    "notes": "No updater released yet."
+    "latestVersion": "1.0.0",
+    "exeUrl": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v1/ExcelUpdater.exe",
+    "exeSha256": "3634ea4c02250928e93a61ca627fcdd17289e628d362b8d1aa8153ccdbb85414",
+    "notes": "First release of Excel Updater."
   }
 }
