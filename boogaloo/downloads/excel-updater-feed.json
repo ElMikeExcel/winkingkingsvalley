@@ -1638,12 +1638,6 @@
       "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v2/config.Weather2.Particle.toml",
       "sha256": "a94c469cabab01d5985eef6681ecabd9cf2f3b60ee83d4597beaeda9c50297d0",
       "size": 822
-    },
-    {
-      "path": "kubejs/config/web_server.json",
-      "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/excel-updater-v2/config.kubejs.web_server.json",
-      "sha256": "04f97399e5ebbafddc78b786d8476d5fd6aad44753e01f1becee23b5dc7bd577",
-      "size": 126
     }
   ]
 }
