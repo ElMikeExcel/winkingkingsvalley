@@ -1,4 +1,4 @@
-{
+﻿{
   "schemaVersion": 1,
   "generatedAt": "2027-01-01T23:20:24Z",
   "pack": {
@@ -1612,8 +1612,8 @@
   ],
   "fullPackZip": {
     "url": "https://github.com/ElMikeExcel/winkingkingsvalley/releases/download/boogaloo-mods-v4/Excel.Boogaloo.Mods.V4.zip",
-    "sha256": "fc6bb885553cce904cd4b0eded38e93bc33985de5f8760a3b92c7657d11a3ebd",
-    "size": 1089057875
+    "sha256": "58535a38a4cf2ef193c6ee5fc6e88685620be5fcd58bb4a094a88289322069ef",
+    "size": 1089113099
   },
   "updater": {
     "latestVersion": "2.0.0",
